@@ -44,17 +44,3 @@ Running the pipeline writes these artifacts to `outputs/`:
 - `noise_config.json`
 - `run_metadata.json`
 
-## Run
-
-```bash
-cd /Users/gokulnambiar/Codex/noisy_entity_extraction
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python data/download_data.py
-python main.py
-```
-
-The default run evaluates the first 800 test sentences to keep runtime practical on a laptop. Use `python main.py --max-examples 3453` to score the full CoNLL-2003 test split.
-
-On the first run, the script caches the default DistilBERT NER model under the system temporary directory instead of writing large model weights into the repository.
