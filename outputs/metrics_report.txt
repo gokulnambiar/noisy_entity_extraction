@@ -1,0 +1,9 @@
+Noisy Entity Extraction Robustness Audit
+
+Clean baseline F1: 0.905
+Most damaging corruption: casing_corruption
+
+casing_corruption: noisy F1 0.343, normalized F1 0.768, recovery 0.424
+token_dropout: noisy F1 0.767, normalized F1 0.729, recovery -0.038
+typo_noise: noisy F1 0.828, normalized F1 0.836, recovery 0.008
+context_truncation: noisy F1 0.869, normalized F1 0.828, recovery -0.042

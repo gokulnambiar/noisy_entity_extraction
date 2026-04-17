@@ -1,0 +1,6 @@
+{
+  "seed": 13,
+  "typo_token_fraction": 0.2,
+  "token_dropout_rate": 0.2,
+  "context_window": 1
+}

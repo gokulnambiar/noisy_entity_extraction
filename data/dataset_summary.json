@@ -1,0 +1,20 @@
+{
+  "dataset": "conll2003",
+  "splits": {
+    "train": 14041,
+    "validation": 3250,
+    "test": 3453
+  },
+  "label_names": [
+    "O",
+    "B-PER",
+    "I-PER",
+    "B-ORG",
+    "I-ORG",
+    "B-LOC",
+    "I-LOC",
+    "B-MISC",
+    "I-MISC"
+  ],
+  "train_vocabulary_size": 23623
+}

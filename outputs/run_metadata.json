@@ -1,0 +1,11 @@
+{
+  "model_name": "dslim/distilbert-NER",
+  "device": "mps",
+  "max_examples": 800,
+  "noise_types": [
+    "typo_noise",
+    "token_dropout",
+    "context_truncation",
+    "casing_corruption"
+  ]
+}
